@@ -1,0 +1,7 @@
+streamlit==1.47.1
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+torchaudio==2.7.1+cpu
+pillow==11.3.0
+mysql-connector-python==9.4.0
+matplotlib==3.10.5
